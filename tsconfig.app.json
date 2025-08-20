@@ -21,7 +21,23 @@
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
-    "noUncheckedSideEffectImports": true
+    "noUncheckedSideEffectImports": true,
+    "baseUrl": ".",
+    "paths": {
+      "animations/*": ["./src/animations/*"],
+      "assets/*": ["./src/assets/*"],
+      "components/*": ["./src/components/*"],
+      "context/*": ["./src/context/*"],
+      "hooks/*": ["./src/hooks/*"],
+      "lang/*": ["./src/lang/*"],
+      "logic/*": ["./src/logic/*"],
+      "pages/*": ["./src/pages/*"],
+      "physic/*": ["./src/physic/*"],
+      "styles/*": ["./src/styles/*"],
+      "theme/*": ["./src/theme/*"],
+      "types/*": ["./src/types/*"],
+      "utils/*": ["./src/utils/*"]
+    }
   },
   "include": ["src"]
 }

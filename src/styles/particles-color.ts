@@ -1,0 +1,16 @@
+export const particlesColor = {
+  proton: '#FF4D4D',
+  protonLabel: '#FFFFFF',
+  neutron: '#2979FF',
+  neutronLabel: '#FFFFFF',
+  electron: '#00FFF7',
+  electronLabel: '#004D40',
+  positron: '#FF80AB',
+  positronLabel: '#212121',
+  antineutrino: '#80DEEA',
+  antineutrinoLabel: '#263238',
+  neutrino: '#00E676',
+  neutrinoLabel: '#212121',
+  xRay: '#FFD600',
+  xRayLabel: '#212121',
+}
